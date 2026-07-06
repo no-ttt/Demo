@@ -1,0 +1,10 @@
+/* Cirrus — webfonts
+   No brand font files were provided (no codebase/Figma attached).
+   Substituting Google Fonts nearest to a "tech SaaS" feel:
+   - Space Grotesk: geometric display face for headings/wordmark
+   - Inter: workhorse UI/body sans, excellent at small sizes
+   - Noto Sans TC: Traditional Chinese companion to Inter (bilingual zh/en copy)
+   - JetBrains Mono: for card numbers, invoice IDs, code/API snippets
+   Flagged to user in readme.md — swap in real brand fonts if/when supplied. */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500;600&display=swap');

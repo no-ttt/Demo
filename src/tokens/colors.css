@@ -1,0 +1,65 @@
+:root {
+  /* ---- base palette ---- */
+  --ink-950: #05070c;
+  --ink-900: #0a0e17;
+  --ink-850: #0d1220;
+  --ink-800: #11172a;
+  --ink-700: #1a2238;
+  --ink-600: #262f4a;
+  --ink-500: #3a4568;
+
+  --paper-100: #f6f8fc;
+  --paper-200: #dfe4ee;
+  --paper-300: #a7b0c0;
+  --paper-400: #6b7386;
+
+  --cyan-300: #7fe9fb;
+  --cyan-400: #45dbf5;
+  --cyan-500: #22d3ee;
+  --cyan-600: #0fb8d4;
+  --cyan-700: #0891b2;
+  --cyan-900: #0a4a5c;
+
+  --success-500: #34d399;
+  --warning-500: #fbbf24;
+  --danger-500: #f8717c;
+  --danger-600: #ef4a56;
+
+  /* ---- semantic: surfaces ---- */
+  --bg-canvas: var(--ink-950);
+  --bg-canvas-alt: var(--ink-900);
+  --bg-surface: var(--ink-850);
+  --bg-surface-raised: var(--ink-800);
+  --bg-surface-hover: var(--ink-700);
+  --bg-inset: rgba(0, 0, 0, 0.28);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --border-accent: rgba(34, 211, 238, 0.5);
+
+  /* ---- semantic: text ---- */
+  --fg-primary: var(--paper-100);
+  --fg-secondary: var(--paper-300);
+  --fg-muted: var(--paper-400);
+  --fg-on-accent: #041014;
+  --fg-inverse: var(--ink-950);
+
+  /* ---- semantic: accent / actions ---- */
+  --accent-default: var(--cyan-500);
+  --accent-hover: var(--cyan-400);
+  --accent-active: var(--cyan-600);
+  --accent-soft: rgba(34, 211, 238, 0.12);
+  --accent-glow: rgba(34, 211, 238, 0.35);
+
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger-soft: rgba(248, 113, 124, 0.14);
+
+  /* ---- light surface (secondary theme, used sparingly e.g. printed invoice) ---- */
+  --bg-light-canvas: var(--paper-100);
+  --bg-light-surface: #ffffff;
+  --fg-light-primary: #0d1220;
+  --fg-light-secondary: #4a5468;
+  --border-light: #e2e6ee;
+}
